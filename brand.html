@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luciano Cotto — Brand · Motion · WebUI · AiDesign</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@300,400,500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+<link href="style.css" rel="stylesheet">
+<!-- <script src="script.js"></script> -->
+
+</head>
+<body>
+<!-- GRAIN OVERLAY -->
+<div class="grain"></div>
+
+<!-- <div class="hero-item">
+    <div class="reel-frame video-frameRatioUnset" >
+    <video id="reel-video" autoplay loop muted playsinline preload="metadata">
+      <source src="video/phone-dark.webm" type="video/webm">  
+      Tu navegador no puede reproducir este video.
+    </video> 
+    </div>
+</div> -->
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- LOADER -->
+<div class="loader" id="loader" style="position:fixed;inset:0;background:var(--bg);z-index:100002;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;">
+  <div id="loaderCounter" style="font-family:var(--display);font-size:56px;font-weight:300;color:var(--text);">0</div>
+  <div style="width:200px;height:2px;background:var(--border);overflow:hidden;">
+    <div id="loaderBar" style="height:100%;width:0%;background:var(--accent);"></div>
+  </div>
+  <div style="font-family:var(--mono);font-size:14px;color:var(--text-muted);letter-spacing:4px;text-transform:uppercase;">Cargando portfolio</div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="mainNav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Luciano Cotto</a>
+    <ul class="nav-links">
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="brand.html" class="active" >Brand</a></li>
+      <li><a href="motion.html" >Motion</a></li>
+      <li><a href="web-uxui.html" >Web UXUI</a></li>
+      <!-- <li><a href="#aidesign" target="_blank">AiDesign</a></li> -->
+    </ul>
+    <div class="nav-contact-cv-btn">
+      <a href="LucianoCotto-CV-DigitalDesigner.pdf" class="nav-cv-btn" style="margin-right:16px" target="_blank" >Descargar CV</a>
+      <a href="https://wa.me/5491144150898" class="nav-contact-btn contact-btn-transition">Hablemos</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+   <a href="index.html">Home</a>
+  <a href="brand.html">Brand</a>
+  <a href="motion.html">Motion</a>
+  <a href="web-uxui.html">Web UXUI</a>
+  <!-- <a href="#aidesign" data-mobile-link>AiDesign</a> -->
+  <a href="LucianoCotto-CV-DigitalDesigner.pdf" style="color:var(--accent);"  target="_blank">Descargar CV </a>
+  <a href="https://wa.me/5491144150898" style="color:var(--accent);">Hablemos →</a>
+</div>
+
+<!-- ==================== HOME ==================== -->
+<section class="hero section" id="home">
+ 
+
+    <div class="hero-content">
+
+    <div class="hero-eyebrow"><span class="line"></span><span>Logo · Branding · Comunicación</span></div>
+    <h1 class="hero-headline">
+      <div >Branding,<span class="accent-word"> mucho más</span></div>
+      <div>que<span class="outline-word"> un logo.</span></div>
+    </h1>
+    <p class="hero-sub">Universos visuales y sistemas de identidad para destacar en el mercado.</p>
+   <!-- <div class="hero-ctas">
+       <a href="#" class="btn-primary">Ver proyectos</a> 
+      <a href="https://wa.me/5491144150898" class="btn-secondary">Hablemos →</a>
+    </div>-->
+
+  </div>
+
+
+<!--   <div class="hero-meta ">
+    <div class="hero-stats ">
+      <div class="hero-stat"><span class="hero-stat-number counter" data-target="20">0</span><span class="hero-stat-label">Años</span></div>
+      <div class="hero-stat"><span class="hero-stat-number counter" data-target="183">0</span><span class="hero-stat-label">Proyectos</span></div>
+      <div class="hero-stat"><span class="hero-stat-number counter" data-target="6">0</span><span class="hero-stat-label">Países</span></div>
+    </div>
+    <div class="hero-scroll"><span>Scroll</span><span class="arrow"></span></div>
+  </div> -->
+
+
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item">Branding<span class="sep">◆</span>Logo<span class="sep">◆</span>Layouts<span class="sep">◆</span>Moodboard<span class="sep">◆</span>Visual Identity<span class="sep">◆</span>Grid<span class="sep">◆</span>Colors<span class="sep">◆</span>Typography<span class="sep">◆</span>Brief<span class="sep">◆</span></span>
+    <span class="marquee-item">Branding<span class="sep">◆</span>Logo<span class="sep">◆</span>Layouts<span class="sep">◆</span>Moodboard<span class="sep">◆</span>Visual Identity<span class="sep">◆</span>Grid<span class="sep">◆</span>Colors<span class="sep">◆</span>Typography<span class="sep">◆</span>Brief<span class="sep">◆</span></span>
+  </div>
+</div>
+
+<!-- SPECIALTIES -->
+
+  </div>
+</div>
+
+<!-- ==================== BRAND ==================== -->
+<section class="section" id="brand">
+  <div class="section-header">
+    <div class="section-label reveal-up">01 — Brand Design</div>
+    <h2 class="section-title reveal-up">Identidad con<br>propósito.</h2>
+    <p class="section-subtitle reveal-up">Creo marcas que destacan: logotipos, sistemas de identidad, guidelines y aplicaciones que comunican valor desde el primer contacto.</p>
+  </div>
+ 
+
+<!-- BRAND WORK 1 - INNERGIVING Project 1 -->
+      <div class="webui-project-1col" id="motionGrid2">
+
+          <!-- WebUI Project 1 -->
+          <div class="webui-project reveal-up webui-project-mobile" data-category="web">
+            <div class="webui-device">
+
+              <div class="reel-frame reveal-up" id="reel-frame">   
+                <video id="work01-video" autoplay loop muted playsinline preload="metadata">
+                    <source src="video/works-brand/workBrand-Hori_16x9-Innergiving.mp4" type="video/mp4">
+                    Tu navegador no puede reproducir este video.
+                </video>
+                </div>
+            </div>
+
+            <div class="webui-details">
+              <div class="webui-client">Logo + Branding + Webapp + Website</div>
+                <h3 class="webui-name">INNERGIVING</h3>
+                <dl class="webui-brief">
+                  <dt>Desafío</dt><dd>Crear la identidad visual de una Fundación de Salud Mental Adolescente en Arizona, USA. Debía reflejar la sinergia de la solidaridad y salud mental de los jóvenes.</dd>
+                  <dt>Solución</dt><dd>Diseño de Logo, Brandbook, UX UI en Figma, Website, Webapp, Wireframes, User Flow.</dd>
+                  <dt>Resultado</dt><dd>+40% en tasa de conversión en el Lanzamiento. Desarrollo en 4 semanas.</dd>
+                </dl>
+                <div class="webui-tech"><span>Branding</span><span>UXUI</span><span>Figma</span><span>Website</span><span>Webapp</span></div>
+                <!--<div class="webui-cta-row">Ver caso completo →</div>-->
+            </div>
+        </div>
+
+          <!-- WebUI Project 2 -->
+      <!--     <div class="webui-project reveal-up webui-project-mobile" data-category="uxui">
+            <div class="webui-device">
+              
+                  <div class="reel-frame reveal-up" id="reel-frame">   
+                  <video id="work01-video" autoplay loop muted playsinline preload="metadata">
+                      <source src="video/works/workBRand-loop16_9.mp4" type="video/mp4">
+                      Tu navegador no puede reproducir este video.
+                  </video>
+                  </div>
+              
+            </div>
+            <div class="webui-details">
+              <div class="webui-client">Innergiving</div>
+              <h3 class="webui-name">Plataforma de bienestar digital</h3>
+              <dl class="webui-brief">
+                <dt>Desafío</dt><dd>Diseñar plataforma intuitiva de meditación con alta retención de usuarios.</dd>
+                <dt>Solución</dt><dd>Research, wireframes, prototipo interactivo, diseño UI completo y handoff.</dd>
+                <dt>Resultado</dt><dd>85% satisfacción en testing de usabilidad.</dd>
+              </dl>
+              <div class="webui-tech"><span>Figma</span><span>Prototyping</span><span>Design System</span><span>Handoff</span></div>
+              <div class="webui-cta-row">Ver caso completo →</div>
+            </div>
+          </div> -->
+
+          <!-- WebUI Project 3 -->
+      <!--     <div class="webui-project reveal-up webui-project-mobile" data-category="app">
+            <div class="webui-device">
+              
+                 <div class="reel-frame reveal-up" id="reel-frame">   
+                  <video id="work01-video" autoplay loop muted playsinline preload="metadata">
+                      <source src="video/works/workBRand-loop16_9.mp4" type="video/mp4">
+                      Tu navegador no puede reproducir este video.
+                  </video>
+                  </div>
+              
+            </div>
+            <div class="webui-details">
+              <div class="webui-client">Kydak</div>
+              <h3 class="webui-name">Dashboard analytics — Mobile App</h3>
+              <dl class="webui-brief">
+                <dt>Desafío</dt><dd>Rediseñar experiencia mobile de un dashboard de datos complejos.</dd>
+                <dt>Solución</dt><dd>Simplificación de métricas, navegación por gestos, gráficos claros.</dd>
+                <dt>Resultado</dt><dd>-60% tiempo para encontrar métricas clave.</dd>
+              </dl>
+              <div class="webui-tech"><span>Figma</span><span>React Native</span><span>Data Viz</span><span>User Testing</span></div>
+              <div class="webui-cta-row">Ver caso completo →</div>
+            </div>
+          </div> -->
+
+      </div><!-- FIN WEBUI GRID -->
+
+
+
+
+
+
+  <div class="brand-grid" id="brandGrid">
+
+
+    <!-- Brand Item 1 -->
+    <div class="brand-item reveal-scale video-frameRatioUnset" data-category="branding">
+      
+      <div class="brand-item-info">
+        <div class="brand-item-name">Innergiving</div>
+        <div class="brand-item-type">UX UI + Webapp + Desktop</div>
+        <!--<div class="brand-item-cta">Ver proyecto →</div>-->
+      </div>
+
+      <div class="brand-item-content">
+          <div class="reel-frame reveal-up video-frameRatioUnset" id="reel-frame">
+          <video id="reel-video" autoplay loop muted playsinline preload="metadata">
+            <source src="video/works-brand/workBrand-Vert_3x4-Innergiving-03.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video> 
+          </div>
+      </div>
+
+      <div class="brand-item-bg" style="background:linear-gradient(135deg,#1a1a2e,#16213e);"> 
+      </div>
+
+    </div>
+
+    <!-- Brand Item 2 -->
+    <div class="brand-item reveal-scale video-frameRatioUnset" data-category="branding">
+      
+       <div class="brand-item-info">
+          <div class="brand-item-name">Innergiving</div>
+          <div class="brand-item-type">UX UI + Website + Desktop</div>
+          <!--<div class="brand-item-cta" >Ver proyecto →</div>-->
+      </div>
+
+      <div class="brand-item-content">
+        <div class="reel-frame reveal-up video-frameRatioUnset" id="reel-frame">
+        <video id="reel-video" autoplay loop muted playsinline preload="metadata">
+          <source src="video/works-brand/workBrand-Vert_3x4-Innergiving-01.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video> 
+        </div>
+      </div>
+
+      <div class="brand-item-bg" style="background:linear-gradient(135deg,#2d1b3d,#1a1a2e);"></div>
+     
+    </div>
+
+
+    <!-- Brand Item 3 -->
+    <div class="brand-item reveal-scale video-frameRatioUnset" data-category="branding">
+      
+       <div class="brand-item-info">
+          <div class="brand-item-name">Innergiving</div>
+          <div class="brand-item-type">UX UI + Webapp + Mobile</div>
+          <!--<div class="brand-item-cta" >Ver proyecto →</div>-->
+      </div>
+
+      <div class="brand-item-content">
+        <div class="reel-frame reveal-up video-frameRatioUnset" id="reel-frame">
+        <video id="reel-video" autoplay loop muted playsinline preload="metadata">
+          <source src="video/works-brand/workBrand-Vert_3x4-Innergiving-02.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video> 
+        </div>
+      </div>
+
+      <div class="brand-item-bg" style="background:linear-gradient(135deg,#2d1b3d,#1a1a2e);"></div>
+     
+    </div>
+
+  </div>
+
+
+</section>
+
+<!-- ==================== MOTION ==================== -->
+
+<!-- ==================== WebUI ==================== -->
+
+
+<!-- ==================== AiDESIGN ==================== -->
+
+
+<!-- ==================== CONTACT ==================== -->
+<section class="contact-section" id="contact">
+  <div class="contact-grid">
+    <div>
+
+      <ul class="footer-menu" >
+      <li><a href="index.html"  >Home</a></li>
+      <li><a href="brand.html" >Brand</a></li>
+      <li><a href="motion.html" class="active" >Motion</a></li>
+      <li><a href="web-uxui.html" >Web UXUI</a></li>
+      </ul>
+
+      <div class="section-label reveal-up">Contacto</div>
+      <h2 class="contact-headline reveal-up">¿Listo para crear algo<br><span style="color:var(--accent);">extraordinario?</span></h2>
+      <p class="contact-sub reveal-up">Trabajo remoto con equipos globales. Si tenés un proyecto en mente, hablemos.</p>
+      
+    </div>
+
+    <div class="contact-links reveal-up">
+      <a href="mailto:designerlucianocotto@gmail.com" class="contact-link"><span class="contact-link-icon"><img src="img/noun_email.svg" role="img" alt="Email" style="max-width: 24px;"/></span><span>designerlucianocotto@gmail.com</span></a>
+      <a href="https://wa.me/5491144150898" target="_blank" class="contact-link"><span class="contact-link-icon"><img src="img/noun_whatsapp.svg" role="img" alt="WhatsApp" style="max-width: 24px;"/></span><span>WhatsApp</span></a>
+      <a href="https://linkedin.com/in/designerlucianocotto/" target="_blank" class="contact-link"><span class="contact-link-icon"><img src="img/noun_linkedin.svg" role="img" alt="Linkedin" style="max-width: 21px;"/></span><span>in/designerlucianocotto/</span></a>
+    </div>
+   
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-left">© 2027 Luciano Cotto</div>
+  <div class="footer-right">
+    <a href="https://wa.me/5491144150898" target="_blank">WhatsApp</a>
+    <a href="https://linkedin.com/in/designerlucianocotto/" target="_blank">LinkedIn</a>
+    <!--<a href="https://www.instagram.com/dglucianocotto/" target="_blank">Instragram</a>
+     <a href="https://behance.net/lucianocotto" target="_blank">Behance</a> -->
+    
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/5491144150898" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><img src="img/noun_whatsapp.svg" role="img" alt="WhatsApp" style="max-width: 60%;"/></a>
+
+
+
+
+
+ 
+
+<script src='script.js'></script>
+
+
+</body>
+</html>
+

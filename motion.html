@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luciano Cotto — Brand · Motion · WebUI · AiDesign</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@300,400,500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+<link href="style.css" rel="stylesheet">
+<!-- <script src="script.js"></script> -->
+
+</head>
+<body>
+<!-- GRAIN OVERLAY -->
+<div class="grain"></div>
+
+<!-- <div class="hero-item">
+    <div class="reel-frame video-frameRatioUnset" >
+    <video id="reel-video" autoplay loop muted playsinline preload="metadata">
+      <source src="video/phone-dark.webm" type="video/webm">  
+      Tu navegador no puede reproducir este video.
+    </video> 
+    </div>
+</div> -->
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- LOADER -->
+<div class="loader" id="loader" style="position:fixed;inset:0;background:var(--bg);z-index:100002;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;">
+  <div id="loaderCounter" style="font-family:var(--display);font-size:56px;font-weight:300;color:var(--text);">0</div>
+  <div style="width:200px;height:2px;background:var(--border);overflow:hidden;">
+    <div id="loaderBar" style="height:100%;width:0%;background:var(--accent);"></div>
+  </div>
+  <div style="font-family:var(--mono);font-size:14px;color:var(--text-muted);letter-spacing:4px;text-transform:uppercase;">Cargando portfolio</div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="mainNav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Luciano Cotto</a>
+    <ul class="nav-links">
+      <li><a href="index.html"  >Home</a></li>
+      <li><a href="brand.html" >Brand</a></li>
+      <li><a href="motion.html" class="active" >Motion</a></li>
+      <li><a href="web-uxui.html" >Web UXUI</a></li>
+      <!-- <li><a href="#aidesign" target="_blank">AiDesign</a></li> -->
+    </ul>
+    <div class="nav-contact-cv-btn">
+      <a href="LucianoCotto-CV-DigitalDesigner.pdf" class="nav-cv-btn" style="margin-right:16px" target="_blank" >Descargar CV</a>
+      <a href="https://wa.me/5491144150898" class="nav-contact-btn contact-btn-transition">Hablemos</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="brand.html">Brand</a>
+  <a href="motion.html">Motion</a>
+  <a href="web-uxui.html">Web UXUI</a>
+  <!-- <a href="#aidesign" data-mobile-link>AiDesign</a> -->
+  <a href="LucianoCotto-CV-DigitalDesigner.pdf" style="color:var(--accent);"  target="_blank">Descargar CV </a>
+  <a href="https://wa.me/5491144150898" style="color:var(--accent);">Hablemos →</a>
+</div>
+
+<!-- ==================== HOME ==================== -->
+<section class="hero section" id="home">
+ 
+
+    <div class="hero-content">
+
+    <div class="hero-eyebrow"><span class="line"></span><span>Motion · Edition · Film AI</span></div>
+    <h1 class="hero-headline">
+      <div >Motion<span class="accent-word"> Designer</span></div>
+      <div>dando <span class="outline-word"> vida a marcas.</span></div>
+    </h1>
+    <p class="hero-sub">Dinámica audiovisual, ritmo y velocidad.</p>
+   <!-- <div class="hero-ctas">
+       <a href="#" class="btn-primary">Ver proyectos</a> 
+      <a href="https://wa.me/5491144150898" class="btn-secondary">Hablemos →</a>
+    </div>-->
+
+  </div>
+
+
+<!--   <div class="hero-meta ">
+    <div class="hero-stats ">
+      <div class="hero-stat"><span class="hero-stat-number counter" data-target="20">0</span><span class="hero-stat-label">Años</span></div>
+      <div class="hero-stat"><span class="hero-stat-number counter" data-target="183">0</span><span class="hero-stat-label">Proyectos</span></div>
+      <div class="hero-stat"><span class="hero-stat-number counter" data-target="6">0</span><span class="hero-stat-label">Países</span></div>
+    </div>
+    <div class="hero-scroll"><span>Scroll</span><span class="arrow"></span></div>
+  </div> -->
+
+
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item">Edición<span class="sep">◆</span>Motion Design<span class="sep">◆</span>Guiones<span class="sep">◆</span>Storyboard<span class="sep">◆</span>Filmaker<span class="sep">◆</span>Sound Design<span class="sep">◆</span>After Effects<span class="sep">◆</span>AI generative<span class="sep">◆</span>Premiere<span class="sep">◆</span>ComfyUI<span class="sep">◆</span>Locuciones IA<span class="sep">◆</span></span>
+    <span class="marquee-item">Edición<span class="sep">◆</span>Motion Design<span class="sep">◆</span>Guiones<span class="sep">◆</span>Storyboard<span class="sep">◆</span>Filmaker<span class="sep">◆</span>Sound Design<span class="sep">◆</span>After Effects<span class="sep">◆</span>AI generative<span class="sep">◆</span>Premiere<span class="sep">◆</span>ComfyUI<span class="sep">◆</span>Locuciones IA<span class="sep">◆</span></span>
+  </div>
+</div>
+
+<!-- SPECIALTIES -->
+ 
+
+<!-- ==================== BRAND ==================== -->
+ 
+
+<!-- ==================== MOTION ==================== -->
+<section class="section" id="motion">
+ 
+  <div class="section-header">
+    <div class="section-label reveal-up">02 — Motion & Video</div>
+    <h2 class="section-title reveal-up">Movimiento<br>que comunica.</h2>
+    <p class="section-subtitle reveal-up">Animaciones, reels y piezas audiovisuales diseñadas para captar atención, explicar conceptos y generar acción.</p>
+  </div>
+
+    <!--   <div class="reel-container reveal-scale" id="reelContainer"
+         data-popup-type="video"
+         data-popup-title="Showreel 2024"
+         data-popup-cat="Motion Reel"
+         data-popup-caption="Recopilación de los mejores trabajos de motion design del año. Explainer videos, brand animations y UI motion."
+         data-popup-meta="After Effects,Premiere,Blender"
+         data-popup-video="https://www.youtube.com/embed/dQw4W9WcXcQ?autoplay=0&mute=1">
+      <div class="reel-placeholder">
+        <div class="reel-play-btn">▶</div>
+        <div class="reel-title">Showreel 2024</div>
+      </div>
+    </div> -->
+ 
+
+  <!-- <div class="motion-title reveal-up">Reel <div class="motion-meta">Motion · 2026</div></div>
+  <div class="reel-frame reveal-up" id="reel-frame">
+    <video id="reel-video" controls poster="video/fmc-reelAI2026-poster.jpg" playsinline preload="metadata">
+      <source src="video/fmc-reelAI2026-web.mp4" type="video/mp4">
+      Tu navegador no puede reproducir este video.
+    </video>
+  </div> -->
+
+
+  <!--   <div class="projects-filter reveal-up">
+    <button class="filter-btn active" data-filter="all" data-group="motion">Todos</button>
+    <button class="filter-btn" data-filter="explainer" data-group="motion">Explainer</button>
+    <button class="filter-btn" data-filter="social" data-group="motion">Social Media</button>
+    <button class="filter-btn" data-filter="uimotion" data-group="motion">UI Animation</button>
+    <button class="filter-btn" data-filter="brandmotion" data-group="motion">Brand Motion</button>
+  </div> -->
+
+
+  <div class="motion-grid" id="motionGrid2">
+
+
+    <!-- Motion 4 -->
+    <div class="motion-item reveal-scale" data-category="uimotion">
+      
+      <div class="reel-frame reveal-up" id="reel-frame">   
+      <video id="work01-video" autoplay loop muted playsinline  preload="metadata">
+          <source src="video/works/workMotion01-B-Hori_16x12--motionZurich.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+      </video>
+      </div>
+
+      <!-- <div class="motion-thumb">
+        <div class="motion-play-icon">▶</div>
+      </div> -->
+
+      <div class="motion-info wrap-item-info">
+       <div class="motion-title">Campañas de Incentivos . Zurich</div>
+        <div class="motion-meta">Comunicación · Edición · Animaciones</div>
+      </div>
+
+    </div>
+
+    <!-- Motion 5 -->
+    <div class="motion-item reveal-scale" data-category="uimotion">
+      
+      <div class="reel-frame reveal-up" id="reel-frame">   
+      <video id="work01-video" autoplay loop muted playsinline  preload="metadata">
+          <source src="video/works/workMotion01-B-Hori_16x12--motionZurich.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+      </video>
+      </div>
+
+      <div class="motion-info wrap-item-info">
+        <div class="motion-title">Totems Y Pantallas Gigantes . Eventos Zurich</div>
+        <div class="motion-meta">Comunicación · Edición · Animaciones</div>
+      </div>
+
+    </div>
+
+    <!-- Motion 5 -->
+    <div class="motion-item reveal-scale" data-category="uimotion">
+      
+      <div class="reel-frame reveal-up" id="reel-frame">   
+      <video id="work01-video" autoplay loop muted playsinline  preload="metadata">
+          <source src="video/works/workMotion01-B-Hori_16x12--motionZurich.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+      </video>
+      </div>
+
+      <div class="motion-info wrap-item-info">
+       <div class="motion-title">Evento corporativo . Zurich</div>
+        <div class="motion-meta">Comunicación · Edición · Animaciones</div>
+      </div>
+
+    </div>
+
+  </div><!-- FIN MOTION GRID -->
+
+  
+
+  <div class="motion-grid" id="motionGrid1">
+
+    <!-- Motion 1 -->
+    <div class="motion-item reveal-scale" data-category="explainer"  >
+      
+
+
+        <div class="reel-frame reveal-up" id="reel-frame"> 
+          <video id="reel-video" autoplay loop muted playsinline preload="metadata">
+            <source src="video/works/workMotion01-B-Hori_16x12--motionZurich.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+          </video> 
+        </div>
+
+        <div class="motion-info">
+          <div class="motion-title">VIDEO EXPLICATIVO — E-LEARNING</div>
+          <div class="motion-meta">Explainer · Curso de 13 capítulos · voces IA </div>
+ 
+        </div>
+        
+
+    </div>
+    
+
+    <!-- Motion 2 -->
+    <div class="motion-item reveal-scale" data-category="social">
+
+
+
+      <div class="reel-frame reveal-up" id="reel-frame">   
+      <video id="work01-video" autoplay loop muted playsinline preload="metadata">
+          <source src="video/works/workMotion01-B-Hori_16x12--motionZurich.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+      </video>
+      </div>
+       <div class="motion-info">
+          <div class="motion-title">CAMPAÑA DE CAPACITACIONES — ZURICH Argentina</div>
+          <div class="motion-meta">Redes Sociales · Filmación y edición · 2026 </div>
+      </div>
+
+    </div>
+
+
+    <!-- Motion 3 -->
+    <div class="motion-item reveal-scale" data-category="social">
+
+      
+
+
+      <div class="reel-frame reveal-up" id="reel-frame">   
+      <video id="work01-video" autoplay loop muted playsinline preload="metadata">
+          
+          <source src="video/works/workMotion01-B-Hori_16x12--motionZurich.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+      </video>
+      </div>
+       <div class="motion-info">
+          <div class="motion-title">CAMPAÑA DE CAPACITACIONES — ZURICH Argentina</div>
+          <div class="motion-meta">Redes Sociales · Filmación y edición · 2026 </div>
+      </div>
+    </div>
+
+
+  </div><!-- FIN MOTION GRID -->
+
+
+
+
+</section>
+
+<!-- ==================== WebUI ==================== -->
+ 
+
+<!-- ==================== AiDESIGN ==================== -->
+ 
+
+<!-- ==================== CONTACT ==================== -->
+<section class="contact-section" id="contact">
+
+ 
+
+  <div class="contact-grid">
+    
+
+    <div>
+
+      <ul class="footer-menu" >
+      <li><a href="index.html"  >Home</a></li>
+      <li><a href="brand.html" >Brand</a></li>
+      <li><a href="motion.html" class="active" >Motion</a></li>
+      <li><a href="web-uxui.html" >Web UXUI</a></li>
+      </ul>
+
+      <div class="section-label reveal-up">Contacto</div>
+      <h2 class="contact-headline reveal-up">¿Listo para crear algo<br><span style="color:var(--accent);">extraordinario?</span></h2>
+      <p class="contact-sub reveal-up">Trabajo remoto con equipos globales. Si tenés un proyecto en mente, hablemos.</p>
+      
+    </div>
+
+    <div class="contact-links reveal-up">
+      <a href="mailto:designerlucianocotto@gmail.com" class="contact-link"><span class="contact-link-icon"><img src="img/noun_email.svg" role="img" alt="Email" style="max-width: 24px;"/></span><span>designerlucianocotto@gmail.com</span></a>
+      <a href="https://wa.me/5491144150898" target="_blank" class="contact-link"><span class="contact-link-icon"><img src="img/noun_whatsapp.svg" role="img" alt="WhatsApp" style="max-width: 24px;"/></span><span>WhatsApp</span></a>
+      <a href="https://linkedin.com/in/designerlucianocotto/" target="_blank" class="contact-link"><span class="contact-link-icon"><img src="img/noun_linkedin.svg" role="img" alt="Linkedin" style="max-width: 21px;"/></span><span>in/designerlucianocotto/</span></a>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-left">© 2027 Luciano Cotto</div>
+  <div class="footer-right">
+    
+    <a href="https://wa.me/5491144150898" target="_blank">WhatsApp</a>
+    <a href="https://linkedin.com/in/designerlucianocotto/" target="_blank">LinkedIn</a>
+    <!--<a href="https://www.instagram.com/dglucianocotto/" target="_blank">Instragram</a>
+     <a href="https://behance.net/lucianocotto" target="_blank">Behance</a> -->
+     
+
+      
+  </div>
+
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/5491144150898" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><img src="img/noun_whatsapp.svg" role="img" alt="WhatsApp" style="max-width: 60%;"/></a>
+
+
+
+ 
+
+<script src='script.js'></script>
+
+</body>
+</html>
+
