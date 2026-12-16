@@ -443,7 +443,7 @@ body .hero-item .reel-frame.mix-blend-mode{mix-blend-mode: screen;}
 }
 .motion-item:hover .motion-play-icon { opacity: 1; transform: translate(-50%,-50%) scale(1); }
 
-.motion-info { padding: 16px; background: var(--bg-card);}
+.motion-info { padding: 8px 16px; background: var(--bg-card);}
 .motion-info.wrap-item-info { background: var(--bg-card);}
 
 
