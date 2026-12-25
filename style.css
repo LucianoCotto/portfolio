@@ -210,11 +210,42 @@ img { display: block; max-width: 100%; }
 .section-grid-line { width: 100%; height: 1px; background: var(--border); margin: 40px 0; }
 
 /* ===================== HERO ===================== */
-.hero { min-height: 88vh; display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; padding-top: var(--nav-height); }
+.hero {
+ min-height: 85vh; display: flex; 
+ flex-direction: column; justify-content: center; 
+ position: relative; overflow: hidden; padding-top: var(--nav-height); 
+ /*background: url("img/bkg-brutalist_01.png");*/
+}
+
+ section#home-hero,section#brand-hero, 
+ section #motion-hero,section#webuxui-hero,section#aidesign-hero
+ {background-position-y: -18vh;}
+
+section#home-hero{
+  background: url("img/bkg-brutalist_01.png");
+background-position-y: -18vh;
+}
+section#brand-hero{
+  background: url("img/bkg-brutalist_01-brand.png");
+  background-position-y: -18vh;
+}
+section#motion-hero{
+  background: url("img/bkg-brutalist_01-motion.png");
+  background-position-y: -18vh;
+}
+section#webuxui-hero{
+  background: url("img/bkg-brutalist_01-webuxui.png");
+  background-position-y: -18vh;
+}
+section#aidesign-hero{
+  background: url("img/bkg-brutalist_01-aidesign.png");
+  background-position-y: -18vh;
+}
+
 .hero-bg-grid {
   position: absolute; inset: 0; pointer-events: none;
   background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px);
-  background-size: 60px 60px; opacity: 0.3;
+  background-size: 60px 60px; opacity: 0.73;
 }
 
 .hero-item{
@@ -229,7 +260,13 @@ img { display: block; max-width: 100%; }
   }
 body .hero-item .reel-frame.mix-blend-mode{mix-blend-mode: screen;}
 
-.hero-content { position: relative; z-index: 2; max-width: 1400px; margin: 0 auto; padding: 0 24px; width: 100%; }
+.hero-content { 
+  position: relative; z-index: 2; 
+  max-width: 1400px; margin: 0 auto; 
+  padding: 0 24px; width: 100%; 
+
+}
+
 .hero-eyebrow { font-family: var(--mono); font-size: clamp(12px, 4vw, 14px); letter-spacing: 2%; text-transform: uppercase; color: var(--accent); margin-bottom: 32px; display: flex; align-items: center; gap: 16px; }
 .hero-eyebrow .line { width: 32px; height: 1px; background: var(--accent); }
 .hero-headline { font-family: var(--display); font-size: clamp(40px, 11vw, 84px); font-weight: 600; line-height: 0.95; letter-spacing: -2px; margin-bottom: 32px; }
@@ -263,7 +300,12 @@ body .hero-item .reel-frame.mix-blend-mode{mix-blend-mode: screen;}
 @keyframes scrollPulse { 0%,100%{opacity:.3;transform:scaleY(.6);} 50%{opacity:1;transform:scaleY(1);} }
 
 @media(max-width:780px) {
+  .hero{min-height: 100vh; }
   .hero-content {padding: 0 0px;}
+  section#home-hero {
+    background: url("img/bkg-brutalist_01-mobile.png");
+    background-size: cover; padding-top: 0px;
+  }
   .hero-headline .outline-word { -webkit-text-stroke: 1px var(--text);}
   .hero-stats { gap: 24px; }
   .hero-stat-number { font-size: 28px; }
