@@ -288,7 +288,7 @@ body .hero-item .reel-frame.mix-blend-mode{mix-blend-mode: screen;}
 .btn-secondary:hover { border-color: var(--text); transform: translateY(-2px); }
 
 .hero-meta {
-  position: absolute; bottom: 40px; left: 24px; right: 24px; max-width: 1400px; margin: 0 auto;
+  position: absolute; bottom: 16px; left: 46px; right: 24px; max-width: 1400px; margin: 0 auto;
   display: flex; justify-content: space-between; align-items: flex-end;z-index: 1;
 }
 .hero-stats { display: flex; gap: 48px; }
@@ -306,6 +306,8 @@ body .hero-item .reel-frame.mix-blend-mode{mix-blend-mode: screen;}
     background: url("img/bkg-brutalist_01-mobile.png");
     background-size: cover; padding-top: 0px;
   }
+  .hero-meta {
+    bottom: 40px; left: 46px; }
   .hero-headline .outline-word { -webkit-text-stroke: 1px var(--text);}
   .hero-stats { gap: 24px; }
   .hero-stat-number { font-size: 28px; }
