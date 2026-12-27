@@ -361,7 +361,7 @@ body .hero-item .reel-frame.mix-blend-mode{mix-blend-mode: screen;}
 @keyframes scrollPulse { 0%,100%{opacity:.3;transform:scaleY(.6);} 50%{opacity:1;transform:scaleY(1);} }
 
 @media(max-width:973px) {
-    .hero-content {padding: 24px 0px 0 0px; max-width: 100%; margin: 0 ;}
+    .hero-content {padding: 24px 0px 48px 0px; max-width: 100%; margin: 0 ;}
 }
 @media(max-width:780px) {
   .hero{min-height: 90vh; }
@@ -371,7 +371,7 @@ body .hero-item .reel-frame.mix-blend-mode{mix-blend-mode: screen;}
     background-size: cover; padding-top: 0px;
   }
   .hero-meta {
-    bottom: 40px; left: 46px; }
+    bottom: 24px; left: 24px; }
   .hero-headline .outline-word { -webkit-text-stroke: 1px var(--text);}
   .hero-stats { gap: 24px; }
   .hero-stat-number { font-size: 28px; }
