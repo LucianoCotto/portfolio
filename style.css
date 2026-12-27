@@ -179,7 +179,7 @@ img { display: block; max-width: 100%; }
 .contact-btn-transition{transition: all 0.3s; cursor: pointer; background: var(--accent)}
 
 .nav-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 8px; }
-.nav-toggle span { width: 24px; height: 2px; background: var(--text); transition: all 0.3s; display: block; }
+.nav-toggle span { width: 30px; height: 6px; background: var(--border); transition: all 0.3s; display: block; }
 .nav-toggle--open span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
 .nav-toggle--open span:nth-child(2) { opacity: 0; }
 .nav-toggle--open span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
