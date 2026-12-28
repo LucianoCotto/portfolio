@@ -49,7 +49,7 @@ DEFAULT COLOR ACCENT
 :root {
   --bg: #fffefa;
   --bg-alt: #bfb8ab;
-  --bg-card: #0f0419;
+  --bg-card: #191104;
   --bg-modal: #0d0d0d;
   --text: #0a0a0a;
   --text-muted: #646464;
@@ -57,7 +57,7 @@ DEFAULT COLOR ACCENT
   --accent: #dec26c;
   --accent-dim: #e2b324;
   --accent-glow: rgba(226, 179, 36, 0.12);
-  --border: #521e6c;
+  --border: #6c5c1e;
   --border-light: #333333;
   --display: 'Clash Display', sans-serif;
   --mono: 'Space Mono', monospace;
@@ -179,7 +179,7 @@ img { display: block; max-width: 100%; }
 .contact-btn-transition{transition: all 0.3s; cursor: pointer; background: var(--accent)}
 
 .nav-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 8px; }
-.nav-toggle span { width: 36px; height: 6px; background: var(--border); transition: all 0.3s; display: block; }
+.nav-toggle span { width: 32px; height: 6px; background: var(--text); transition: all 0.3s; display: block; }
 .nav-toggle--open span:nth-child(1) { transform: rotate(45deg) translate(4px,12px); }
 .nav-toggle--open span:nth-child(2) { opacity: 0; }
 .nav-toggle--open span:nth-child(3) { transform: rotate(-45deg) translate(4px,-12px); }
@@ -262,7 +262,7 @@ section#aidesign-hero{
 body section.hero-video video{
   position: fixed;
   top: 0vh; left: 0;
-  width: 120%; height: 100%;
+  width: 100%; height: 100%;
   object-fit: cover;
   mix-blend-mode: lighten;
   opacity: 0.85;
@@ -366,10 +366,10 @@ body .hero-item .reel-frame.mix-blend-mode{mix-blend-mode: screen;}
 @media(max-width:780px) {
   .hero{min-height: 90vh; }
 
-  section#home-hero {
+  /*section#home-hero {
     background: url("img/bkg-brutalist_01-mobile.png");
     background-size: cover; padding-top: 0px;
-  }
+  }*/
   .hero-meta {
     bottom: 24px; left: 24px; }
   .hero-headline .outline-word { -webkit-text-stroke: 1px var(--text);}
