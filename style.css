@@ -180,9 +180,9 @@ img { display: block; max-width: 100%; }
 
 .nav-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 8px; }
 .nav-toggle span { width: 36px; height: 6px; background: var(--border); transition: all 0.3s; display: block; }
-.nav-toggle--open span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+.nav-toggle--open span:nth-child(1) { transform: rotate(45deg) translate(4px,12px); }
 .nav-toggle--open span:nth-child(2) { opacity: 0; }
-.nav-toggle--open span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+.nav-toggle--open span:nth-child(3) { transform: rotate(-45deg) translate(4px,-12px); }
 
 .mobile-menu {
   display: none; position: fixed; inset: 0; background: var(--bg); z-index: 9999;
